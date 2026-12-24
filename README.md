@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey all, I'm CarlaA64475 ⚡
 
-<!--
-**CarlaA64475/CarlaA64475** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer · Prototyping little ideas
 
-Here are some ideas to get you started:
+> Hello! Reading about CS history • QA engineer • Python & Django • hot sauce 🔥 🙌
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** `Python & SQL` · `Dart` · `Scala` · `Python & pandas` · `TypeScript & Node.js` · `Python & FastAPI`
+
+### Beyond code
+
+- Loves violin
+- Always up for a good book recommendation
+
+### Right now
+
+- 📚 Learning Java and Scala
+- 🧪 Exploring clean code
+
+### Curious about
+
+- side projects
+- automation
+
+_Happy coding!_
